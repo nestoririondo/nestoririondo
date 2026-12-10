@@ -1,14 +1,19 @@
 ## 👋 Hi, I'm Néstor
 
-Full stack developer and engineering team lead, based in Berlin. By day I build industrial IoT software; the rest of the time I make small tools I actually use.
+Engineering team lead in Berlin. I lead the team behind an industrial IoT platform and own its software architecture, while staying hands-on in the code.
 
-### Open source projects
+My focus is AI in engineering teams: spec-driven workflows that make delivery faster, and LLM features with evals and security built in.
 
-- **[nowboard](https://github.com/nestoririondo/nowboard)**: a calm kanban board that stores every task as a markdown file in your Obsidian vault
-- **[traces](https://github.com/nestoririondo/traces)**: your own private map of where you've been: OwnTracks + stops, trips, places and Markdown notes
+### Things I've built
+
+- **[interview-simulator](https://github.com/nestoririondo/interview-simulator)**: LLM mock interviews with structured scorecards, prompt-injection defences and evals (Python)
+- **[traces](https://github.com/nestoririondo/traces)**: a private, self-hosted map of where you've been (open source)
+- **[Nowboard](https://usenowboard.com)**: a calm task board for iPhone and Mac, every task a markdown file (Swift)
+
+### What I work with
+
+TypeScript · React · Python · Swift · software architecture · team leadership
 
 ### Find me
 
-- Website and freelance work: [nestoririondo.com](https://nestoririondo.com)
-- LinkedIn: [nestor-iriondo](https://www.linkedin.com/in/nestor-iriondo/)
-- If my open-source tools are useful to you, you can [sponsor me](https://github.com/sponsors/nestoririondo)
+[nestoririondo.com](https://nestoririondo.com) · [LinkedIn](https://www.linkedin.com/in/nestor-iriondo/) · [Sponsor my open-source work](https://github.com/sponsors/nestoririondo)
